@@ -495,8 +495,10 @@ def benchmark_page():
     st.header("Benchmark performance")
 
     st.write(
-        "December 14, 2026 uniform-N50 benchmark summaries. "
-        "The principal and radius-specific cohorts are reported separately."
+        "Benchmark performance of dsRNASeeker and comparator methods "
+        "across three experimental datasets (FLAG-ZBP1, J2 and Z22). "
+        "Ranking performance is evaluated using average precision (AP) "
+        "and area under the receiver operating characteristic curve (ROC-AUC)."
     )
 
     d = load_publication_table("Benchmark_metrics.csv")
@@ -510,14 +512,7 @@ def benchmark_page():
         benchmark_file.read_bytes()
     ).hexdigest()
 
-    st.caption(
-        "Manuscript benchmark release: v1.0.7 | "
-        f"Data SHA-256: {fingerprint[:16]}"
-    )
-
-    st.caption(
-        "Principal benchmarks and all nine radius evaluations use Null-Z N=50 and IntaRNA."
-    )
+    st.caption("Manuscript benchmark release: v1.0.7")
 
     subset = st.radio(
         "Candidate subset",
@@ -608,18 +603,31 @@ def benchmark_page():
         )
 
     with st.expander("Search-radius sensitivity"):
-        radius = load_publication_table("TableS2_radius_metrics.csv").copy()
-
-        radius["score_source"] = radius["score_source"].replace({
-            "Prior Table S2 (rounded to 3 decimals)":
-                "Radius-specific benchmark",
-            "anchor_matched_user_verified_config":
-                "Radius-specific benchmark",
-        })
-
-        radius = radius.rename(
-            columns={"score_source": "Evaluation basis"}
+        st.write(
+            "Sensitivity of candidate prioritization to genomic "
+            "search windows of 1, 2 and 5 kb."
         )
+
+        radius = load_publication_table(
+            "TableS2_radius_metrics.csv"
+        ).copy()
+
+        radius = radius[[
+            "study",
+            "radius_bp",
+            "candidate_n",
+            "positive",
+            "negative",
+            "AP",
+            "ROC_AUC",
+        ]].rename(columns={
+            "study": "Study",
+            "radius_bp": "Search radius (bp)",
+            "candidate_n": "Candidates",
+            "positive": "Positive",
+            "negative": "Negative",
+            "ROC_AUC": "ROC-AUC",
+        })
 
         st.dataframe(
             radius,
@@ -628,11 +636,10 @@ def benchmark_page():
         )
 
         st.caption(
-            "All nine radius-specific evaluations use Null-Z N=50 "
-            "and IntaRNA. "
-            "FLAG-ZBP1, J2 and Z22 use radius-specific "
-            "labeled cohorts. Table S2 reports their "
-            "radius-specific counts and performance."
+            "Each search radius is evaluated using its corresponding "
+            "labeled candidate cohort. All evaluations incorporate "
+            "IntaRNA and the dinucleotide-shuffling null model "
+            "(50 randomizations). See Supplementary Table S2 for details."
         )
 
     with st.expander("Cross-study transfer"):
@@ -675,6 +682,19 @@ def benchmark_page():
         "A universal pretrained classifier is not "
         "recommended by the current transfer results."
     )
+
+    with st.expander("Reproducibility details"):
+        st.caption(
+            "The principal benchmarks and all nine search-radius "
+            "evaluations incorporate IntaRNA and the "
+            "dinucleotide-shuffling null model (Null-Z N=50)."
+        )
+        st.caption(f"Benchmark data SHA-256: {fingerprint}")
+        st.markdown(
+            f"[Benchmark reproduction documentation]"
+            f"({GITHUB}/tree/v1.0.7/"
+            f"reproduce_manuscript/benchmark_sensitivity)"
+        )
 
     st.markdown(
         f"[Download manuscript benchmark data]({DATA_DOI})"
