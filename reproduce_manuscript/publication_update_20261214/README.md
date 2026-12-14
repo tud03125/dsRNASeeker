@@ -1,0 +1,3 @@
+# December 14, 2026 approved publication update
+
+The five replacement PNGs and eleven table CSVs are the author-reviewed publication materials. The three labeled candidate score files match the canonical inputs in `../benchmark_sensitivity/01_benchmarks/`. The canonical reproduction tree now includes processed input replays and the five-study transfer manifest. Extended Data S1–S5 remain in `../extended_data/`. All nine radius evaluations use common-reference Null-Z N=50 and IntaRNA (v1.0.6 scoring implementation). The two additional transfer studies retain their study-specific frozen sources. Table S9 remains a historical no-Null-Z/no-IntaRNA resource measurement. Earlier versions are in Git history.

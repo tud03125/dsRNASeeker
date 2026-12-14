@@ -1,0 +1,227 @@
+[
+  {
+    "study": "FLAG-ZBP1",
+    "radius_bp": 1000,
+    "summary_sha256": "f9e4e29dcaea72b423dce3dc6c6a8fa8c4103c43e0bf96bc1573c494df9bc4b6",
+    "conditions": {
+      "HSV1": {
+        "nullz_sha256": "b32342e5eabdb001622946316f6cc07ec6c6850ca0ba0b4d56d777cb2a4dc451",
+        "n": 878,
+        "N": 50,
+        "intarna_sha256": "9c2209306cb99181147ffe6bed20e166ce734ba9a7faa8cf08901e379ad37630"
+      },
+      "MOCK": {
+        "nullz_sha256": "b32342e5eabdb001622946316f6cc07ec6c6850ca0ba0b4d56d777cb2a4dc451",
+        "n": 878,
+        "N": 50,
+        "intarna_sha256": "9c2209306cb99181147ffe6bed20e166ce734ba9a7faa8cf08901e379ad37630"
+      }
+    },
+    "candidate_n": 878,
+    "case": "HSV1",
+    "control": "MOCK",
+    "annotation_policy": "conservative",
+    "score_replay": true,
+    "scoring_code_sha256": "dfc72e88d7601aa83f9ef944d3681447f044d6e73fb7a54b81cac7dc9143da6a"
+  },
+  {
+    "study": "FLAG-ZBP1",
+    "radius_bp": 2000,
+    "summary_sha256": "ba0eb8ff0c90f62b2ecf1024648c130b83adb33694c08e524932f20b1ff3d63f",
+    "conditions": {
+      "HSV1": {
+        "nullz_sha256": "b8cdd6afe65a43647b6a79cb34295ffaa8f5ca50a7d1a94c8215730ee1b2dba5",
+        "n": 1852,
+        "N": 50,
+        "intarna_sha256": "9694673f01ce016f03a375e7f2227d89ab3dac693af4807bfa0ed10daab80578"
+      },
+      "MOCK": {
+        "nullz_sha256": "b8cdd6afe65a43647b6a79cb34295ffaa8f5ca50a7d1a94c8215730ee1b2dba5",
+        "n": 1852,
+        "N": 50,
+        "intarna_sha256": "9694673f01ce016f03a375e7f2227d89ab3dac693af4807bfa0ed10daab80578"
+      }
+    },
+    "candidate_n": 1852,
+    "case": "HSV1",
+    "control": "MOCK",
+    "annotation_policy": "conservative",
+    "score_replay": true,
+    "scoring_code_sha256": "dfc72e88d7601aa83f9ef944d3681447f044d6e73fb7a54b81cac7dc9143da6a"
+  },
+  {
+    "study": "FLAG-ZBP1",
+    "radius_bp": 5000,
+    "summary_sha256": "59d9a26b984afbca941c5fcf808170a173c13b71e2651e67acdd7195480df899",
+    "conditions": {
+      "HSV1": {
+        "nullz_sha256": "4337ecdeefd8f5aaedf41f265d5d709754312e2bd16c25599214a8cbadde6fad",
+        "n": 5455,
+        "N": 50,
+        "intarna_sha256": "76f9116092015488a05fbeab1f4902242d4efa8142504625ad6d11951911211a"
+      },
+      "MOCK": {
+        "nullz_sha256": "4337ecdeefd8f5aaedf41f265d5d709754312e2bd16c25599214a8cbadde6fad",
+        "n": 5455,
+        "N": 50,
+        "intarna_sha256": "76f9116092015488a05fbeab1f4902242d4efa8142504625ad6d11951911211a"
+      }
+    },
+    "candidate_n": 5455,
+    "case": "HSV1",
+    "control": "MOCK",
+    "annotation_policy": "conservative",
+    "score_replay": true,
+    "scoring_code_sha256": "dfc72e88d7601aa83f9ef944d3681447f044d6e73fb7a54b81cac7dc9143da6a"
+  },
+  {
+    "study": "J2",
+    "radius_bp": 1000,
+    "summary_sha256": "1bb8f3c79c020734833353c8db6efe5876579dfdc82f1551b537e30a2ed48e6f",
+    "conditions": {
+      "H446_sgDHX9": {
+        "nullz_sha256": "0859b79adfaafbdc6165a8b6028423252ab6407f7655298f9a5453b37b150c9e",
+        "n": 14089,
+        "N": 50,
+        "intarna_sha256": "031566cfbd6b1f83ea33cdafba9c61120fa5d6b1a51d097e843737fe32df20bc"
+      },
+      "H446_Scramble": {
+        "nullz_sha256": "0859b79adfaafbdc6165a8b6028423252ab6407f7655298f9a5453b37b150c9e",
+        "n": 14089,
+        "N": 50,
+        "intarna_sha256": "031566cfbd6b1f83ea33cdafba9c61120fa5d6b1a51d097e843737fe32df20bc"
+      }
+    },
+    "candidate_n": 14089,
+    "case": "H446_sgDHX9",
+    "control": "H446_Scramble",
+    "annotation_policy": "conservative",
+    "score_replay": true,
+    "scoring_code_sha256": "dfc72e88d7601aa83f9ef944d3681447f044d6e73fb7a54b81cac7dc9143da6a"
+  },
+  {
+    "study": "J2",
+    "radius_bp": 2000,
+    "summary_sha256": "e7b4927a187983fb7c31850fde45c8d23f8d5d95e6c953933911c1e8243ec058",
+    "conditions": {
+      "H446_sgDHX9": {
+        "nullz_sha256": "381767ed0f5faa7baa5ba305a0388a777f63016910ce9ae8a91f799aadc9ab97",
+        "n": 24333,
+        "N": 50,
+        "intarna_sha256": "61b0d9e1e6f5910a91b353f8a5410ebba8b3fb11477e505de7c96f10c626dfc4"
+      },
+      "H446_Scramble": {
+        "nullz_sha256": "381767ed0f5faa7baa5ba305a0388a777f63016910ce9ae8a91f799aadc9ab97",
+        "n": 24333,
+        "N": 50,
+        "intarna_sha256": "61b0d9e1e6f5910a91b353f8a5410ebba8b3fb11477e505de7c96f10c626dfc4"
+      }
+    },
+    "candidate_n": 24333,
+    "case": "H446_sgDHX9",
+    "control": "H446_Scramble",
+    "annotation_policy": "conservative",
+    "score_replay": true,
+    "scoring_code_sha256": "dfc72e88d7601aa83f9ef944d3681447f044d6e73fb7a54b81cac7dc9143da6a"
+  },
+  {
+    "study": "J2",
+    "radius_bp": 5000,
+    "summary_sha256": "04a6566c99fedc654fe3cb796afbffb77e3ac4492bd45ea4f77b1c6c33e1fd92",
+    "conditions": {
+      "H446_sgDHX9": {
+        "nullz_sha256": "a01259ff72ae045b9417ad4029af3c5c565284ab46f996fd25ac3333ffc5cc6c",
+        "n": 44210,
+        "N": 50,
+        "intarna_sha256": "33308ff6b5d3c04b6e5c220529106c2ad6501b259ec52aabd425e85b0c7bd66d"
+      },
+      "H446_Scramble": {
+        "nullz_sha256": "a01259ff72ae045b9417ad4029af3c5c565284ab46f996fd25ac3333ffc5cc6c",
+        "n": 44210,
+        "N": 50,
+        "intarna_sha256": "33308ff6b5d3c04b6e5c220529106c2ad6501b259ec52aabd425e85b0c7bd66d"
+      }
+    },
+    "candidate_n": 44210,
+    "case": "H446_sgDHX9",
+    "control": "H446_Scramble",
+    "annotation_policy": "conservative",
+    "score_replay": true,
+    "scoring_code_sha256": "dfc72e88d7601aa83f9ef944d3681447f044d6e73fb7a54b81cac7dc9143da6a"
+  },
+  {
+    "study": "Z22",
+    "radius_bp": 1000,
+    "summary_sha256": "6ef6a61c8682f755eeaeab43a7e26adad01355f5aed108082bc3d6fbfc572bc5",
+    "conditions": {
+      "IFNb_48h": {
+        "nullz_sha256": "45dab809b3ddf3d2d107579b0dccdafc111b84cd5a5215fa7b9ad77118c80653",
+        "n": 16,
+        "N": 50,
+        "intarna_sha256": "099dbf03ae86aa9c69c11e51285efbe0a885661d554b69293bfafe91f406a791"
+      },
+      "IFNb_0h": {
+        "nullz_sha256": "45dab809b3ddf3d2d107579b0dccdafc111b84cd5a5215fa7b9ad77118c80653",
+        "n": 16,
+        "N": 50,
+        "intarna_sha256": "099dbf03ae86aa9c69c11e51285efbe0a885661d554b69293bfafe91f406a791"
+      }
+    },
+    "candidate_n": 16,
+    "case": "IFNb_48h",
+    "control": "IFNb_0h",
+    "annotation_policy": "conservative",
+    "score_replay": true,
+    "scoring_code_sha256": "dfc72e88d7601aa83f9ef944d3681447f044d6e73fb7a54b81cac7dc9143da6a"
+  },
+  {
+    "study": "Z22",
+    "radius_bp": 2000,
+    "summary_sha256": "b9810e486e2ebf06075e1b23a3e0a1ebe6a6a1266f3dfa19e4badbe72d7b49ef",
+    "conditions": {
+      "IFNb_48h": {
+        "nullz_sha256": "313ba6bd27b20823920e4c4107ee9db142ab30a8a4984ec7de1d9440481dced4",
+        "n": 39,
+        "N": 50,
+        "intarna_sha256": "280324f1c94dc8d61d7a76bdba6c455779bfeef61502fd123f6faf77bb7edd76"
+      },
+      "IFNb_0h": {
+        "nullz_sha256": "313ba6bd27b20823920e4c4107ee9db142ab30a8a4984ec7de1d9440481dced4",
+        "n": 39,
+        "N": 50,
+        "intarna_sha256": "280324f1c94dc8d61d7a76bdba6c455779bfeef61502fd123f6faf77bb7edd76"
+      }
+    },
+    "candidate_n": 39,
+    "case": "IFNb_48h",
+    "control": "IFNb_0h",
+    "annotation_policy": "conservative",
+    "score_replay": true,
+    "scoring_code_sha256": "dfc72e88d7601aa83f9ef944d3681447f044d6e73fb7a54b81cac7dc9143da6a"
+  },
+  {
+    "study": "Z22",
+    "radius_bp": 5000,
+    "summary_sha256": "7ef99fd2fdb8d5dd6fa4d0ef619287415773b87c1bb3434330afb7154cde8c7a",
+    "conditions": {
+      "IFNb_48h": {
+        "nullz_sha256": "8fabeff980ded61a699c58b1f4d1e927ad21484369319ad1241bdfe5a37127c1",
+        "n": 117,
+        "N": 50,
+        "intarna_sha256": "2139f0ef398ac8c23c6e4469c6aaea1b46ff4999004f73b6c08d47be7d0aa44f"
+      },
+      "IFNb_0h": {
+        "nullz_sha256": "8fabeff980ded61a699c58b1f4d1e927ad21484369319ad1241bdfe5a37127c1",
+        "n": 117,
+        "N": 50,
+        "intarna_sha256": "2139f0ef398ac8c23c6e4469c6aaea1b46ff4999004f73b6c08d47be7d0aa44f"
+      }
+    },
+    "candidate_n": 117,
+    "case": "IFNb_48h",
+    "control": "IFNb_0h",
+    "annotation_policy": "conservative",
+    "score_replay": true,
+    "scoring_code_sha256": "dfc72e88d7601aa83f9ef944d3681447f044d6e73fb7a54b81cac7dc9143da6a"
+  }
+]
