@@ -178,7 +178,7 @@ def load_publication_table(filename):
 
 GITHUB = "https://github.com/tud03125/dsRNASeeker"
 
-SOFTWARE_DOI = "https://github.com/tud03125/dsRNASeeker/releases/tag/v1.0.7"
+SOFTWARE_DOI = "https://doi.org/10.5281/zenodo.25204965"
 
 DATA_DOI = SOFTWARE_DOI
 
@@ -732,7 +732,7 @@ def citation_page():
     )
 
     st.markdown(
-        f"[Versioned release / archival link]({SOFTWARE_DOI})"
+        f"[DOI: 10.5281/zenodo.25204965]({SOFTWARE_DOI})"
     )
 
     st.markdown(
