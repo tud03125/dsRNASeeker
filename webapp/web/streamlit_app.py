@@ -170,9 +170,15 @@ BASE = (
     / "benchmark_sensitivity"
 )
 
+PUBLICATION = REPO_ROOT / "reproduce_manuscript" / "extended_data"
+
+@st.cache_data
+def load_publication_table(filename):
+    return pd.read_csv(PUBLICATION / "DataS5_source_tables" / filename)
+
 GITHUB = "https://github.com/tud03125/dsRNASeeker"
 
-SOFTWARE_DOI = "https://doi.org/10.5281/zenodo.24547524"
+SOFTWARE_DOI = "https://github.com/tud03125/dsRNASeeker/releases/tag/v1.0.7"
 
 DATA_DOI = SOFTWARE_DOI
 
@@ -297,16 +303,16 @@ def home_page():
 
 def candidate_page():
     st.header("Candidate explorer")
+    st.info("Updated uniform-N50 candidate scores; archived held-out supervised predictions.")
 
     st.caption(
         "FLAG-ZBP1 benchmark | GSE308488/9 | "
         "HSV-1 versus mock | mm39 | 1 kb"
     )
 
-    d = load_table(
-        "01_benchmarks/"
-        "FLAG_308489_verified_labeled_scores.csv"
-    )
+    d = pd.read_csv(REPO_ROOT / "reproduce_manuscript" /
+        "publication_update_20261214" / "candidate_scores" /
+        "FLAG_308489_verified_labeled_scores.csv")
 
     mapping = load_table("03_transfer/ARM_MAPPING.csv")
 
@@ -489,14 +495,11 @@ def benchmark_page():
     st.header("Benchmark performance")
 
     st.write(
-        "Archived performance from the manuscript's "
-        "assay-labeled benchmark datasets."
+        "December 14, 2026 uniform-N50 benchmark summaries. "
+        "The principal and radius-specific cohorts are reported separately."
     )
 
-    d = load_table(
-        "01_benchmarks/"
-        "ALL_CHANNELS_AND_STRICT_SUBSET.csv"
-    )
+    d = load_publication_table("Benchmark_metrics.csv")
 
     benchmark_file = (
         BASE / "01_benchmarks"
@@ -508,14 +511,12 @@ def benchmark_page():
     ).hexdigest()
 
     st.caption(
-        "Manuscript benchmark release: v1.0.6 | "
+        "Manuscript benchmark release: v1.0.7 | "
         f"Data SHA-256: {fingerprint[:16]}"
     )
 
     st.caption(
-        "The principal benchmarks incorporate Null-Z. "
-        "The separate search-radius sensitivity analyses "
-        "omit Null-Z."
+        "Principal benchmarks and all nine radius evaluations use Null-Z N=50 and IntaRNA."
     )
 
     subset = st.radio(
@@ -594,27 +595,20 @@ def benchmark_page():
 
     with st.expander("Genomic-orientation counts"):
         st.dataframe(
-            load_table(
-                "01_benchmarks/ORIENTATION_COUNTS.csv"
-            ),
+            load_publication_table("Orientation_counts.csv"),
             hide_index=True,
             use_container_width=True,
         )
 
     with st.expander("Paired statistical comparisons"):
         st.dataframe(
-            load_table(
-                "01_benchmarks/"
-                "PAIRED_BOOTSTRAP_DIFFERENCES.csv"
-            ),
+            load_publication_table("Paired_bootstrap.csv"),
             hide_index=True,
             use_container_width=True,
         )
 
     with st.expander("Search-radius sensitivity"):
-        radius = load_table(
-            "02_radius/TableS2_radius_metrics.csv"
-        ).copy()
+        radius = load_publication_table("TableS2_radius_metrics.csv").copy()
 
         radius["score_source"] = radius["score_source"].replace({
             "Prior Table S2 (rounded to 3 decimals)":
@@ -634,8 +628,8 @@ def benchmark_page():
         )
 
         st.caption(
-            "All radii were evaluated without the "
-            "dinucleotide-shuffle null model. "
+            "All nine radius-specific evaluations use Null-Z N=50 "
+            "and IntaRNA. "
             "FLAG-ZBP1, J2 and Z22 use radius-specific "
             "labeled cohorts. Table S2 reports their "
             "radius-specific counts and performance."
@@ -657,10 +651,7 @@ def benchmark_page():
         )
 
         st.dataframe(
-            load_table(
-                "03_transfer/"
-                "TRANSFER_SEQUENCE_SCREEN_SUMMARY.csv"
-            ).round(3),
+            load_publication_table("Transfer_screening.csv").round(3),
             hide_index=True,
             use_container_width=True,
         )
@@ -673,9 +664,7 @@ def benchmark_page():
 
     with st.expander("Precision at top K"):
         st.dataframe(
-            load_table(
-                "01_benchmarks/TIE_AWARE_PRECISION_AT_K.csv"
-            ),
+            pd.read_csv(PUBLICATION / "DataS1_tie_aware_precision_at_k.csv"),
             hide_index=True,
             use_container_width=True,
         )
@@ -701,7 +690,7 @@ def documentation_page():
 The standalone pipeline accepts FASTQ or BAM input.
 
 - [Installation and usage instructions]({GITHUB})
-- [Archived software v1.0.6]({SOFTWARE_DOI})
+- [Archived software v1.0.7]({SOFTWARE_DOI})
 - [Manuscript reproduction instructions]({GITHUB}/tree/main/reproduce_manuscript)
 - [Benchmark and reproduction data]({DATA_DOI})
 
@@ -739,24 +728,24 @@ def citation_page():
     st.subheader("Software and reproducibility materials")
 
     st.markdown(
-        "dsRNASeeker v1.0.6 — Manuscript Benchmark Update."
+        "dsRNASeeker v1.0.7 — Manuscript Benchmark Update."
     )
 
     st.markdown(
-        f"[DOI: 10.5281/zenodo.24547524]({SOFTWARE_DOI})"
+        f"[Versioned release / archival link]({SOFTWARE_DOI})"
     )
 
     st.markdown(
-        f"[Versioned source code]({GITHUB}/tree/v1.0.6)"
+        f"[Versioned source code]({GITHUB}/tree/v1.0.7)"
     )
 
     st.markdown(
         f"[Manuscript benchmark data and reproduction scripts]"
-        f"({GITHUB}/tree/v1.0.6/reproduce_manuscript)"
+        f"({GITHUB}/tree/v1.0.7/reproduce_manuscript)"
     )
 
     st.caption(
-        "The archived v1.0.6 release contains the software, "
+        "The v1.0.7 release contains the software, "
         "benchmark results and manuscript reproducibility "
         "materials. The interactive website is maintained "
         "separately."
@@ -768,7 +757,7 @@ st.title("dsRNASeeker")
 
 st.caption(
     "Double-stranded RNA candidate prioritization "
-    "| Manuscript release v1.0.6"
+    "| Manuscript release v1.0.7"
 )
 
 with st.sidebar:

@@ -4,23 +4,23 @@
     "assay": "FLAG-ZBP1",
     "primary_radius": "1 kb",
     "labels": "75 positive / 52 confident-negative",
-    "adps_ap": 0.790167,
-    "adps_auc": 0.770385
+    "adps_ap": 0.7564433512918839,
+    "adps_auc": 0.7621794871794871
   },
   {
     "study": "GSE184962/4",
     "assay": "Z22",
     "supervised_diagnostic_radius": "5 kb",
     "labels": "20 positive / 38 confident-negative",
-    "adps_ap": 0.358605,
-    "adps_auc": 0.369079
+    "adps_ap": 0.3586054262841478,
+    "adps_auc": 0.369078947368421
   },
   {
     "study": "GSE244103",
     "assay": "J2",
     "primary_radius": "1 kb",
     "labels": "642 positive / 575 confident-negative",
-    "adps_ap": 0.675985,
-    "adps_auc": 0.636151
+    "adps_ap": 0.6759852175707384,
+    "adps_auc": 0.6361506162806447
   }
 ]

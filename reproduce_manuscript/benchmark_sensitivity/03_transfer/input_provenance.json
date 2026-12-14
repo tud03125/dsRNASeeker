@@ -1,9 +1,9 @@
 [
   {
     "study_id": "FLAG_308489",
-    "original_audit_sha256": "d2391204a84ecab78f0a634f78f8b94f629ab7b5ee4682c21896135e6f2a7cdf",
+    "original_audit_sha256": "397f3f2ad86ea52eeb0d8b4f5174e97c100a532e1ba6cc0e15213ff9d6e05946",
     "original_summary_sha256": null,
-    "archived_input_sha256": "13f95ef1478c9045771b31c51482857cc7258bce24a684daaac265e179e7a273",
+    "archived_input_sha256": "0b0ce73dbd4b5287a3a400e1d1711b5053fbef935ae4539530bc5d4edab3ce81",
     "archived_input": "inputs/FLAG_308489.tsv",
     "candidate_universe": 878,
     "positive": 75,

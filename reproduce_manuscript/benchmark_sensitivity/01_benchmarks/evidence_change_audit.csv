@@ -1,4 +1,12 @@
 study,feature,n_changed,max_abs_change
+FLAG_308489,ADPS,877,0.005329957824939613
+FLAG_308489,orientation_adps,0,0.0
+FLAG_308489,annotation_adps,0,0.0
+FLAG_308489,case_expression_adps,0,0.0
+FLAG_308489,energy_adps,878,0.8000189825360668
+FLAG_308489,interface_adps,878,0.9629840546697039
+FLAG_308489,case_editing_adps,0,0.0
+FLAG_308489,RI_adps,0,0.0
 J2_244103,ADPS,14089,0.0568519837135814
 J2_244103,orientation_adps,0,0.0
 J2_244103,annotation_adps,0,0.0

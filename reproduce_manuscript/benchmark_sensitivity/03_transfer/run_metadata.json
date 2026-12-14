@@ -19,5 +19,5 @@
   "original_adps_fabricated": false,
   "interpretation": "Previously inspected cohorts: retrospective development, not fresh validation",
   "note": "Direct-study transfer, source-only selected transfer and pooled LOSO are different estimands",
-  "original_run_manifest_sha256": "ae3a38cedf066096da3a6b17e5346a854cbc1badcc1f59435d830af9088bd81c"
+  "original_run_manifest_sha256": "634dd8f798d897bfcd0d5ca13fc14e7e252042678096e697040207b7d82153be"
 }

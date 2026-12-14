@@ -1,0 +1,116 @@
+{
+  "source_archive_sha256": "5c6bb2c7c2b6d96b784d1273b6494f916dacf08d7a05c618b768c997b0c7eddc",
+  "model_modules": {
+    "priority.py": "dfc72e88d7601aa83f9ef944d3681447f044d6e73fb7a54b81cac7dc9143da6a",
+    "supervised.py": "ab519885d3746e56ee99ba870bccf9fb86cd68b05411e16b73d8b252fb380601",
+    "supervised_transfer.py": "c0d13cccbca06422d8006342639ea39dc79f8760e531fd615d60c1389ca7ce74"
+  },
+  "within_source_provenance": [
+    {
+      "study": "FLAG_308489",
+      "candidate_count": 878,
+      "positive": 75,
+      "negative": 52,
+      "input_file": "inputs/FLAG_308489.csv.gz",
+      "input_sha256": "e0f55e829f49f67583b649c39a5266472a62abf4c4f543424271212e0ec7a240",
+      "principal_reproduced_metrics": [
+        0.7564433512918839,
+        0.7621794871794871,
+        0.8104625499602064,
+        0.7769230769230769,
+        0.6120034995625547,
+        0.5164102564102564,
+        0.5802301635372501,
+        0.47269230769230774
+      ],
+      "nullz_enabled": true,
+      "null_n": 50,
+      "original_summary_sha256": "f9e4e29dcaea72b423dce3dc6c6a8fa8c4103c43e0bf96bc1573c494df9bc4b6",
+      "condition_nullz": {
+        "HSV1": {
+          "sha256": "b32342e5eabdb001622946316f6cc07ec6c6850ca0ba0b4d56d777cb2a4dc451",
+          "n": 878,
+          "N": 50
+        },
+        "MOCK": {
+          "sha256": "b32342e5eabdb001622946316f6cc07ec6c6850ca0ba0b4d56d777cb2a4dc451",
+          "n": 878,
+          "N": 50
+        }
+      },
+      "source_configuration": "common-reference N50, IntaRNA enabled; v1.0.6 scoring; upstream evidence reused"
+    },
+    {
+      "study": "J2_244103",
+      "candidate_count": 14089,
+      "positive": 642,
+      "negative": 575,
+      "input_file": "inputs/J2_244103.csv.gz",
+      "input_sha256": "bbe5502871a4be24e91a23e0955234b50fe4333931e5f8f23e3c229b05a98db9",
+      "principal_reproduced_metrics": [
+        0.6759852175707384,
+        0.6361506162806447,
+        0.7065420592306946,
+        0.7062413652986591,
+        0.592635836276866,
+        0.5783082757686578,
+        0.6082255927820288,
+        0.6178721386970067
+      ],
+      "nullz_enabled": true,
+      "null_n": 50,
+      "original_summary_sha256": "1bb8f3c79c020734833353c8db6efe5876579dfdc82f1551b537e30a2ed48e6f",
+      "condition_nullz": {
+        "H446_sgDHX9": {
+          "sha256": "0859b79adfaafbdc6165a8b6028423252ab6407f7655298f9a5453b37b150c9e",
+          "n": 14089,
+          "N": 50
+        },
+        "H446_Scramble": {
+          "sha256": "0859b79adfaafbdc6165a8b6028423252ab6407f7655298f9a5453b37b150c9e",
+          "n": 14089,
+          "N": 50
+        }
+      },
+      "source_configuration": "common-reference N50, IntaRNA enabled; v1.0.6 scoring; upstream evidence reused"
+    },
+    {
+      "study": "Z22_184962",
+      "candidate_count": 117,
+      "positive": 20,
+      "negative": 38,
+      "input_file": "inputs/Z22_184962.csv.gz",
+      "input_sha256": "2eb8ce3b1b5ee914e6d440685e64f142d61b0fcebc09dfe7b512090ade7982e7",
+      "principal_reproduced_metrics": [
+        0.3586054262841478,
+        0.36907894736842106,
+        0.9404655695611579,
+        0.9513157894736841,
+        0.3448275862068966,
+        0.5,
+        0.3375862068965517,
+        0.4723684210526316
+      ],
+      "nullz_enabled": true,
+      "null_n": 50,
+      "original_summary_sha256": "7ef99fd2fdb8d5dd6fa4d0ef619287415773b87c1bb3434330afb7154cde8c7a",
+      "condition_nullz": {
+        "IFNb_48h": {
+          "sha256": "8fabeff980ded61a699c58b1f4d1e927ad21484369319ad1241bdfe5a37127c1",
+          "n": 117,
+          "N": 50
+        },
+        "IFNb_0h": {
+          "sha256": "8fabeff980ded61a699c58b1f4d1e927ad21484369319ad1241bdfe5a37127c1",
+          "n": 117,
+          "N": 50
+        }
+      },
+      "source_configuration": "common-reference N50, IntaRNA enabled; v1.0.6 scoring; upstream evidence reused"
+    }
+  ],
+  "transfer_original_manifest_sha256": "634dd8f798d897bfcd0d5ca13fc14e7e252042678096e697040207b7d82153be",
+  "radius_replayed": 9,
+  "replay_scope": "processed evidence and frozen cohorts, not raw FASTQ or new BLAST; original upstream scripts not claimed to be archived",
+  "historical_transfer_sources": "two frozen study inputs retained; uniform N50 pertains to principal and radius series, not all five transfer studies"
+}

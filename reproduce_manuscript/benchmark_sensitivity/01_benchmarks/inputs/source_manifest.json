@@ -5,43 +5,33 @@
     "positive": 75,
     "negative": 52,
     "input_file": "inputs/FLAG_308489.csv.gz",
-    "input_sha256": "de7559bc5a7fb510f04147e468d37dc8c72d0c77881281d4e5404b58076c5911",
+    "input_sha256": "e0f55e829f49f67583b649c39a5266472a62abf4c4f543424271212e0ec7a240",
     "principal_reproduced_metrics": [
-      0.7901666148270705,
-      0.7703846153846153,
-      0.7475578955957166,
-      0.7348717948717949,
+      0.7564433512918839,
+      0.7621794871794871,
+      0.8104625499602064,
+      0.7769230769230769,
       0.6120034995625547,
       0.5164102564102564,
       0.5802301635372501,
       0.47269230769230774
     ],
     "nullz_enabled": true,
-    "retained_FLAG_source": {
-      "study": "FLAG_308489",
-      "principal_file": "historical_project_archive/dsRNASeeker_major_revision_20260925/reproducibility_gate_20261011_20261011T164319Z_1035537/manifests/FLAG_source_closeout_20261011T232313Z_1129594/Oxford_Figures_Tables_v104_SINGLE_FOLDER/08_LABEL_FREE_ROBUSTNESS_REVIEW/frozen_source_extract/dsRNASeeker_v1.0.4_manuscript_data/data/principal_audit/FLAG_308489__FLAG_verified_source_rebuilt.audit.tsv",
-      "principal_sha256": "d2391204a84ecab78f0a634f78f8b94f629ab7b5ee4682c21896135e6f2a7cdf",
-      "orientation_file": "historical_project_archive/dsRNASeeker_major_revision_20260925/reproducibility_gate_20261011_20261011T164319Z_1035537/manifests/FLAG_source_closeout_20261011T232313Z_1129594/Oxford_Figures_Tables_v104_SINGLE_FOLDER/08_LABEL_FREE_ROBUSTNESS_REVIEW/forensic_followup_20261030_1193337/FLAG_308489_orientation/candidate_impact_all.csv",
-      "orientation_sha256": "4dd0c689723bd891d243d0e9b5f00d5e3de9d93e8e41bc11d627b2bbde721626",
-      "comparator_file": "historical_work_archive/all_method_candidate_scores_original.tsv.gz",
-      "comparator_sha256": "7a670b61e77a32aa6266fc5d31d0261a085671ecf52b6b92065377e6f1831531",
-      "repository_module_sha256": "148971299f425a156128a5805f0fcef75863a7a3c1d7a54b0eb3fb32906dddd5",
-      "supervised_module_sha256": "ab519885d3746e56ee99ba870bccf9fb86cd68b05411e16b73d8b252fb380601",
-      "sklearn": "1.9.0",
-      "seed": 20260728,
-      "external_adps_max_delta": 0.005329957824939613,
-      "external_group_mismatch_labeled": 0,
-      "principal_reproduced_metrics": [
-        0.7901666148270705,
-        0.7703846153846153,
-        0.7475578955957166,
-        0.7348717948717949,
-        0.6120034995625547,
-        0.5164102564102564,
-        0.5802301635372501,
-        0.47269230769230774
-      ]
-    }
+    "null_n": 50,
+    "original_summary_sha256": "f9e4e29dcaea72b423dce3dc6c6a8fa8c4103c43e0bf96bc1573c494df9bc4b6",
+    "condition_nullz": {
+      "HSV1": {
+        "sha256": "b32342e5eabdb001622946316f6cc07ec6c6850ca0ba0b4d56d777cb2a4dc451",
+        "n": 878,
+        "N": 50
+      },
+      "MOCK": {
+        "sha256": "b32342e5eabdb001622946316f6cc07ec6c6850ca0ba0b4d56d777cb2a4dc451",
+        "n": 878,
+        "N": 50
+      }
+    },
+    "source_configuration": "common-reference N50, IntaRNA enabled; v1.0.6 scoring; upstream evidence reused"
   },
   {
     "study": "J2_244103",
@@ -49,7 +39,7 @@
     "positive": 642,
     "negative": 575,
     "input_file": "inputs/J2_244103.csv.gz",
-    "input_sha256": "31acc292e1dd10b6b8a31d5c299fb77d8fa73799282318c0639652d2951b3fdf",
+    "input_sha256": "bbe5502871a4be24e91a23e0955234b50fe4333931e5f8f23e3c229b05a98db9",
     "principal_reproduced_metrics": [
       0.6759852175707384,
       0.6361506162806447,
@@ -75,7 +65,7 @@
         "N": 50
       }
     },
-    "source_configuration": "full Null-Z, IntaRNA enabled; upstream evidence reused"
+    "source_configuration": "common-reference N50, IntaRNA enabled; v1.0.6 scoring; upstream evidence reused"
   },
   {
     "study": "Z22_184962",
@@ -83,7 +73,7 @@
     "positive": 20,
     "negative": 38,
     "input_file": "inputs/Z22_184962.csv.gz",
-    "input_sha256": "b26fceaeeb75aedc2ed68395dd07a47498e5e1e49ec634b7a99fa7ad51e9d0e4",
+    "input_sha256": "2eb8ce3b1b5ee914e6d440685e64f142d61b0fcebc09dfe7b512090ade7982e7",
     "principal_reproduced_metrics": [
       0.3586054262841478,
       0.36907894736842106,
@@ -109,6 +99,6 @@
         "N": 50
       }
     },
-    "source_configuration": "full Null-Z, IntaRNA enabled; upstream evidence reused"
+    "source_configuration": "common-reference N50, IntaRNA enabled; v1.0.6 scoring; upstream evidence reused"
   }
 ]
