@@ -1,0 +1,4 @@
+benchmark,all_candidates,genomically_inverted,labeled_inverted,positive_inverted,genomically_direct,positive_direct,negative_direct
+FLAG-ZBP1 (1 kb),878,738,126,75,140,0,1
+J2 (1 kb),14089,13863,1193,628,226,14,10
+Z22 (5 kb),117,78,37,3,39,17,4

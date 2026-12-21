@@ -4,6 +4,12 @@
 
 > **Scope.** dsRNASeeker targets an important inverted-TE-associated subclass of dsRNA. It is not a universal detector of every biological dsRNA source, and its structural outputs are computational predictions rather than direct proof of in-vivo duplex formation.
 
+## Start here
+
+* **Check the paper.** Follow the [reviewer guide](docs/REVIEWER_GUIDE.md) for a small test, the processed-data replay and the figure and table index. This route uses the files supplied with the repository.
+* **Analyze your own samples.** Follow [installation](#installation) and choose a [FASTQ or BAM template](#input-samplesheets). These examples require local sequence files and matched references.
+* **Look up commands.** The [CLI reference](docs/CLI_REFERENCE.md) lists the options and defaults for this checkout.
+
 ## Web Explorer
 
 Public HTTPS application: https://dsrnaseeker.streamlit.app/
@@ -44,13 +50,16 @@ dsRNASeeker/
 └── README.md
 ```
 
-The public release should contain one README (`README.md`) and one Conda environment definition (`environment.yml`).
+The full workflow uses `environment.yml`. The lighter [replay requirements](docs/replay-requirements.txt) cover the paper checks.
 
 ## Platform
 
 The manuscript implementation was developed and tested on 64-bit Linux/HPC systems. The environment uses packages from `conda-forge` and `bioconda`.
 
 ## Installation
+
+For new studies, use a full Git clone. To run a specific release, check out that tag before initializing the submodules. A GitHub source ZIP may omit their contents. For the processed paper results use the [reviewer guide](docs/REVIEWER_GUIDE.md).
+
 
 ### 1. Clone the repository and bundled submodules
 
@@ -108,6 +117,9 @@ done
 ```
 
 ## Input samplesheets
+
+Copy [paired FASTQ](samplesheet.fastq.example.tsv), [single FASTQ](samplesheet.fastq.single_end.example.tsv) or [BAM](samplesheet.bam.example.tsv) to the filename in the example below. Replace the sample IDs, paths and conditions. Use the [input checks](docs/REVIEWER_GUIDE.md) before running the workflow.
+
 
 ### FASTQ input
 
@@ -243,6 +255,7 @@ This is useful when integrating pre-existing TE, splicing, or editing analyses.
 | `molecule-model` | Add conservative intramolecular/intermolecular compatibility annotations |
 | `robustness` | Label-free ranking-robustness diagnostics from an existing summary |
 | `supervised-benchmark` | Nested grouped and leave-one-study-family-out supervised evaluation |
+| `supervised-transfer` | Evaluate directed and source-only cross-study transfer |
 | `check` | Check core runtime dependencies and input files |
 
 Use the CLI help as the authoritative parameter reference:
@@ -263,7 +276,7 @@ python3 main.py <command> --help
 --arm-min-cov FLOAT
 ```
 
-The manuscript uses inverted TE pairs as the primary target class. A 1-kb search radius is the manuscript default; it should be interpreted as a parsimonious computational setting, not a universal biological cutoff.
+Principal rankings use all labeled pairs at 1 kb for FLAG-ZBP1 and J2 and at 5 kb for Z22. Table S12 compares all labeled pairs with the genomically inverted subset under matched folds. Table S2 evaluates the radius-specific cohorts.
 
 ### TE analysis
 
@@ -335,23 +348,11 @@ dsRNASeeker prioritizes **putative** inverted-TE-pair dsRNA candidates.
 - ADPS is a ranking score, not a calibrated probability of physical dsRNA formation.
 - Priority tiers are conservative categorical outputs and are separate from continuous-score ROC/PR benchmarking.
 
-## Reproducibility and release freezing
+## Versions and citation
 
-For a manuscript release, record both the Git tag and exact commit SHA. The human-maintained `environment.yml` should remain the installation source of truth.
+Record the commit or release used, the input files, reference versions, command line and software environment. The September Linux snapshot in `environment-linux-64-explicit.txt` documents an earlier installation. The [replay environment](docs/replay-requirements.txt) records the Python package versions for the supplementary checks.
 
-For an exact Linux reproduction snapshot of the tested Conda environment, create an explicit specification after activating the release environment:
-
-```bash
-conda list --explicit > environment-linux-64-explicit.txt
-```
-
-This platform-specific file can be attached to the GitHub release or archived with the manuscript reproducibility materials.
-
-## Citation
-
-A manuscript citation and permanent software DOI will be added to the tagged manuscript release. Until then, cite the repository and the exact commit used.
-
-Repository: https://github.com/tud03125/dsRNASeeker
+[The v1.0.7 source archive](https://doi.org/10.5281/zenodo.25204965) predates the additional supplementary analyses. When citing those analyses, identify the exact revision that contains them.
 
 ## License
 

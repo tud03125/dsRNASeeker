@@ -1,0 +1,17 @@
+sample_id	condition	assay	bio_rep	bam_path	run
+WT_dsRNA_rep1	WT	dsRNA	WT_rep1	WT_dsRNA_rep1.bam	SRR32907305
+WT_dsRNA_rep2	WT	dsRNA	WT_rep2	WT_dsRNA_rep2.bam	SRR32907304
+WT_dsRNA_rep3	WT	dsRNA	WT_rep3	WT_dsRNA_rep3.bam	SRR32907303
+WT_dsRNA_rep4	WT	dsRNA	WT_rep4	WT_dsRNA_rep4.bam	SRR32907302
+ADAR1_KO_dsRNA_rep1	ADAR1_KO	dsRNA	ADAR1_KO_rep1	ADAR1_KO_dsRNA_rep1.bam	SRR32907297
+ADAR1_KO_dsRNA_rep2	ADAR1_KO	dsRNA	ADAR1_KO_rep2	ADAR1_KO_dsRNA_rep2.bam	SRR32907296
+ADAR1_KO_dsRNA_rep3	ADAR1_KO	dsRNA	ADAR1_KO_rep3	ADAR1_KO_dsRNA_rep3.bam	SRR32907295
+ADAR1_KO_dsRNA_rep4	ADAR1_KO	dsRNA	ADAR1_KO_rep4	ADAR1_KO_dsRNA_rep4.bam	SRR32907294
+WT_total_rep1	WT	total	WT_rep1	WT_total_rep1.bam	SRR32907293
+WT_total_rep2	WT	total	WT_rep2	WT_total_rep2.bam	SRR32907292
+WT_total_rep3	WT	total	WT_rep3	WT_total_rep3.bam	SRR32907291
+WT_total_rep4	WT	total	WT_rep4	WT_total_rep4.bam	SRR32907290
+ADAR1_KO_total_rep1	ADAR1_KO	total	ADAR1_KO_rep1	ADAR1_KO_total_rep1.bam	SRR32907285
+ADAR1_KO_total_rep2	ADAR1_KO	total	ADAR1_KO_rep2	ADAR1_KO_total_rep2.bam	SRR32907284
+ADAR1_KO_total_rep3	ADAR1_KO	total	ADAR1_KO_rep3	ADAR1_KO_total_rep3.bam	SRR32907283
+ADAR1_KO_total_rep4	ADAR1_KO	total	ADAR1_KO_rep4	ADAR1_KO_total_rep4.bam	SRR32907282
