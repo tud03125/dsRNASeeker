@@ -11,7 +11,7 @@ dependencies:
   # Python libraries used directly by dsRNASeeker / bundled REDItools2
   - numpy>=1.26,<3
   - pandas>=2.2,<4
-  - scikit-learn>=1.5,<2
+  - scikit-learn>=1.5,<1.10
   - joblib>=1.4
   - pysam>=0.22
   - pybigwig>=0.3.22
