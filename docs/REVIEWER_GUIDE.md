@@ -64,12 +64,16 @@ The [label rules](../reproduce_manuscript/data/label_definitions_exact.tsv) and 
 
 | Candidate study | Validation evidence | Principal labeled pairs |
 |---|---|---|
-| GSE308489, 1 kb | Linked FLAG-ZBP1 RIP and input, case enrichment | 75 positive, 52 negative |
+| GSE308488 (MEF subset of GSE308489), 1 kb | Linked FLAG-ZBP1 RIP and input, case enrichment | 75 positive, 52 negative |
 | GSE244103, 1 kb | GSE244104 J2 and input, projected onto the candidate set | 642 positive, 575 negative |
 | GSE184962, 5 kb | GSE184964 Z22, input and background, case specificity | 20 positive, 38 negative |
 
+See the [study library map](../reproduce_manuscript/data/STUDY_LIBRARY_MAP.md) for the five studies, evidence for each accession and the two Z22 cohort definitions.
+
 The public entry point uses supplied pair labels for FLAG-ZBP1 and Z22. A rule or checksum alone cannot reconstruct the underlying assay measurements. The transfer folder's `SAMPLE_ACCESSION_INVENTORY.csv` records earlier file references. It is incomplete for reproducing raw library selection. The counts for GSE293278 have a separate [library list](../reproduce_manuscript/additional_analyses/label_support/libraries.tsv).
 
-Principal cross-validation uses supplied groups. Shared repeat arms can cross folds in FLAG-ZBP1 and Z22. The [analysis notes](../reproduce_manuscript/additional_analyses/README.md) give the counts and the separate sensitivity analyses. For cross-study performance, consult [the held-out study results](../reproduce_manuscript/benchmark_sensitivity/03_transfer/outer_source_only_transfer_metrics.csv), the [source-only selection records](../reproduce_manuscript/benchmark_sensitivity/03_transfer/inner_source_only_candidates.csv) and the [sequence screen](../reproduce_manuscript/benchmark_sensitivity/03_transfer/TRANSFER_SEQUENCE_SCREEN_SUMMARY.csv). Holding one study out of a particular fit does not establish that its data were unseen during method development.
+Principal cross-validation uses supplied groups. Shared repeat arms can cross folds in FLAG-ZBP1 and Z22. The [analysis notes](../reproduce_manuscript/additional_analyses/README.md) give the counts and the separate sensitivity analyses. For Table S6B–C, use the [directed transfer results](../reproduce_manuscript/benchmark_sensitivity/03_transfer/TRANSFER_SEQUENCE_SCREEN_SUMMARY.csv). Each model is trained on one study and applied to a different study. In the prediction file, select evaluation `directed` and panel `raw7`. Panel B includes all labeled test pairs. Panel C uses the same predictions after removing pairs with exact, near or unresolved arm matches against that training study. The screen uses saved sequence alignments. It does not exclude every possible homology.
+
+The separate exploratory analysis trains on four studies at a time. For that analysis, consult [the held-out study results](../reproduce_manuscript/benchmark_sensitivity/03_transfer/outer_source_only_transfer_metrics.csv) and the [source-only selection records](../reproduce_manuscript/benchmark_sensitivity/03_transfer/inner_source_only_candidates.csv). The directed sequence screen does not establish the screening status of the pooled models. Holding one study out of a particular fit does not establish that its data were unseen during method development.
 
 The replay compares all 18 Figure 2 study and method combinations against the benchmark and equal-weight tables. See `original/Figure2_metrics.csv`. Figure S6 also checks the plotted positions on the supplied composite. These are numerical checks. Fonts and rendering may differ across systems.

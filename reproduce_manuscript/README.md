@@ -2,6 +2,8 @@
 
 [Start with the reviewer guide](../docs/REVIEWER_GUIDE.md) for installation, tested inputs and Figure S6.
 
+The [study library map](data/STUDY_LIBRARY_MAP.md) lists candidate inputs and assay records separately. See [the benchmark guide](../docs/BENCHMARK_REPRODUCTION.md) for the scope of the Table S9 resource measurements.
+
 Start with [the processed-input replay](additional_analyses/README.md). It covers the revised Figure 2, Figure S7, the equal-weight row of Table 2B, S5 and Tables S10–S13. The revised Figure 2 supersedes Figure2_FINAL.png. Use extended_data/ for the updated workbook. The versioned directories below preserve the original benchmark materials.
 
 Current December 2026 benchmark materials and commands: [benchmark_sensitivity/README.md](benchmark_sensitivity/README.md).

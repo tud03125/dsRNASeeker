@@ -1,4 +1,8 @@
-# Production reliability update (candidate, not historical benchmark replacement)
+# Engineering notes for an earlier implementation
+
+These notes describe an earlier development configuration. The J2 compatibility issue and Null-Z implementation described below refer to that configuration. For the manuscript analyses, use the [benchmark guide](BENCHMARK_REPRODUCTION.md). For current checkpoint behavior, see [Null-Z execution](NULLZ_EXECUTION.md).
+
+## Original engineering notes
 
 IntaRNA is optional ancillary output; ADPS does not use its E column. The historical environment allowed an incompatible legacy 1.2.5 executable. When `--do-intarna` is supplied, the updated implementation performs a finite-energy synthetic preflight before expensive processing, preserves the exact query/target ordering and CSV E column, distinguishes successful and header-only no-interaction predictions, and stops on execution/parse errors with diagnostics. Output TSV retains `pair_id` and `E`; status and provenance are separate sidecars. An old table without a matching provenance sidecar is recomputed. Use one writer per run directory. A failed run is not a valid new result. Use new output directories when changing module flags or configurations. Do not interpret the absence of an IntaRNA file as proof of a disabled run without checking parameters.
 
