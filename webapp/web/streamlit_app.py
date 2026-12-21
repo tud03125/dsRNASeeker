@@ -178,7 +178,7 @@ def load_publication_table(filename):
 
 GITHUB = "https://github.com/tud03125/dsRNASeeker"
 
-SOFTWARE_DOI = "https://doi.org/10.5281/zenodo.25204965"
+SOFTWARE_DOI = "https://doi.org/10.5281/zenodo.25493404"
 
 DATA_DOI = SOFTWARE_DOI
 
@@ -487,7 +487,7 @@ def analysis_page():
         supervised_page()
 
     st.markdown(
-        f"[Full FASTQ/BAM workflow]({GITHUB})"
+        f"[Full FASTQ/BAM workflow]({GITHUB}/tree/v1.0.8)"
     )
 
 
@@ -512,7 +512,7 @@ def benchmark_page():
         benchmark_file.read_bytes()
     ).hexdigest()
 
-    st.caption("Manuscript benchmark release: v1.0.7")
+    st.caption("Manuscript benchmark release: v1.0.8")
 
     subset = st.radio(
         "Candidate subset",
@@ -692,8 +692,7 @@ def benchmark_page():
         st.caption(f"Benchmark data SHA-256: {fingerprint}")
         st.markdown(
             f"[Benchmark reproduction documentation]"
-            f"({GITHUB}/tree/v1.0.7/"
-            f"reproduce_manuscript/benchmark_sensitivity)"
+            f"({GITHUB}/blob/v1.0.8/docs/REVIEWER_GUIDE.md)"
         )
 
     st.markdown(
@@ -709,9 +708,9 @@ def documentation_page():
 
 The standalone pipeline accepts FASTQ or BAM input.
 
-- [Installation and usage instructions]({GITHUB})
-- [Archived software v1.0.7]({SOFTWARE_DOI})
-- [Manuscript reproduction instructions]({GITHUB}/tree/main/reproduce_manuscript)
+- [Installation and usage instructions]({GITHUB}/tree/v1.0.8)
+- [Archived software v1.0.8]({SOFTWARE_DOI})
+- [Manuscript reproduction instructions]({GITHUB}/blob/v1.0.8/docs/REVIEWER_GUIDE.md)
 - [Benchmark and reproduction data]({DATA_DOI})
 
 ### Online analysis
@@ -748,24 +747,24 @@ def citation_page():
     st.subheader("Software and reproducibility materials")
 
     st.markdown(
-        "dsRNASeeker v1.0.7 — Manuscript Benchmark Update."
+        "dsRNASeeker v1.0.8"
     )
 
     st.markdown(
-        f"[DOI: 10.5281/zenodo.25204965]({SOFTWARE_DOI})"
+        f"[DOI: 10.5281/zenodo.25493404]({SOFTWARE_DOI})"
     )
 
     st.markdown(
-        f"[Versioned source code]({GITHUB}/tree/v1.0.7)"
+        f"[Versioned source code]({GITHUB}/tree/v1.0.8)"
     )
 
     st.markdown(
         f"[Manuscript benchmark data and reproduction scripts]"
-        f"({GITHUB}/tree/v1.0.7/reproduce_manuscript)"
+        f"({GITHUB}/tree/v1.0.8/reproduce_manuscript)"
     )
 
     st.caption(
-        "The v1.0.7 release contains the software, "
+        "The v1.0.8 release contains the software, "
         "benchmark results and manuscript reproducibility "
         "materials. The interactive website is maintained "
         "separately."
@@ -777,7 +776,7 @@ st.title("dsRNASeeker")
 
 st.caption(
     "Double-stranded RNA candidate prioritization "
-    "| Manuscript release v1.0.7"
+    "| Manuscript release v1.0.8"
 )
 
 with st.sidebar:
@@ -789,7 +788,7 @@ with st.sidebar:
 
     st.divider()
 
-    st.markdown(f"[Source code]({GITHUB})")
+    st.markdown(f"[Source code]({GITHUB}/tree/v1.0.8)")
     st.markdown(f"[Software archive]({SOFTWARE_DOI})")
     st.markdown(f"[Benchmark data]({DATA_DOI})")
 
