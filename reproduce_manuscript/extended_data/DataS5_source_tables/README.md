@@ -1,1 +1,1 @@
-CSV exports of the eight Data S5 numerical worksheets (not original upstream CSV byte copies). The workbook is the source of these derived exports.
+The eight original CSV files were exported from Data S5. Four additional CSV files provide the source values for sheets S10 through S13. See additional_analyses/README.md for the analysis definitions.

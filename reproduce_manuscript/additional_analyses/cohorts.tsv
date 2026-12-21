@@ -1,0 +1,8 @@
+source_id	display_label	positive	negative	scope
+GSE308489__w1000_standardized	FLAG-ZBP1 1 kb	75	52	Legacy panel. Use 01_benchmarks for principal scoring.
+GSE184962_4__w1000_standardized	Z22 1 kb	5	3	Small radius diagnostic.
+GSE184962_4__w5000_expanded	Z22 5 kb	20	38	Condition-specific set. Transfer has 28/38. Use current scoring.
+GSE244103__w1000_standardized	J2 H446 total 1 kb	642	575	Current scores in 01_benchmarks supersede older values.
+GSE220315__frozen_august	J2 chemotherapy study	65	39	Comparator and source for one transfer study. Use 03_transfer for transfer.
+GSE244104__frozen_august	J2 input comparator	444	239	Separate from the projection onto GSE244103.
+GSE293278__frozen_august	ADAR1 loss, HAP1 5 kb	18	53	Data S2 and Table S13 only in this analysis. Outside the five-study transfer.

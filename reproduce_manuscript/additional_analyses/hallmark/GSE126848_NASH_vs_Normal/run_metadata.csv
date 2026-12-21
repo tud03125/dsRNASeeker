@@ -1,0 +1,2 @@
+dataset,species,case,control,input_gene_count_rows,retained_ranked_genes,candidate_genes_in_summary,candidate_genes_in_ranked_universe,msigdb_identifier_overlap_n,msigdb_identifier_overlap_fraction,hallmark_version
+GSE126848_NASH_vs_Normal,human,NASH,Normal_weight,39063,14400,31,23,3718,0.25819444444444445,2026.1.Hs

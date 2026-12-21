@@ -25,7 +25,7 @@ uncertainty, paired comparator tests, genomic orientation,
 radius sensitivity, rank stability, cross-study transfer
 and computational resource measurements.
 
-Machine-readable CSV versions of the eight Data S5 numerical worksheets are available in the reproducibility archive under reproduce_manuscript/extended_data/DataS5_source_tables/.
+Machine-readable CSV versions of the twelve Data S5 numerical worksheets are available in the reproducibility archive under reproduce_manuscript/extended_data/DataS5_source_tables/.
 
 ## Benchmark configurations
 
@@ -79,4 +79,4 @@ SHA256_MANIFEST.tsv records the SHA-256 checksum of every
 data and documentation file in this package, excluding
 the checksum manifest itself.
 
-The numerical results are unchanged from the revised benchmark analysis. Documentation and workbook provenance descriptions have been clarified.
+The first eight numerical sheets are retained. The four added sheets cover S10 weights, S11 contrasts including Table 2B equal weighting, S12 matched radius folds and S13 shared-arm intervals. The S13 supervised split is pair-level. The root manifest covers the six top-level documents and data files. The source-table directory has a separate checksum file.
