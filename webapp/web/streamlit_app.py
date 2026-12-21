@@ -503,10 +503,7 @@ def benchmark_page():
 
     d = load_publication_table("Benchmark_metrics.csv")
 
-    benchmark_file = (
-        BASE / "01_benchmarks"
-        / "ALL_CHANNELS_AND_STRICT_SUBSET.csv"
-    )
+    benchmark_file = PUBLICATION / "DataS5_source_tables" / "Benchmark_metrics.csv"
 
     fingerprint = hashlib.sha256(
         benchmark_file.read_bytes()
@@ -525,6 +522,12 @@ def benchmark_page():
     key = (
         "all" if subset == "All labeled candidates"
         else "genomic_inverted_only"
+    )
+
+    st.caption(
+        "This view uses the principal benchmark scores. The inverted subset "
+        "filters these scores by genomic orientation. Table S12 separately "
+        "recomputes scores with matched radius folds."
     )
 
     s = d.loc[d.subset.eq(key)].copy()
@@ -689,7 +692,7 @@ def benchmark_page():
             "evaluations incorporate IntaRNA and the "
             "dinucleotide-shuffling null model (Null-Z N=50)."
         )
-        st.caption(f"Benchmark data SHA-256: {fingerprint}")
+        st.caption(f"Benchmark_metrics.csv SHA-256: {fingerprint}")
         st.markdown(
             f"[Benchmark reproduction documentation]"
             f"({GITHUB}/blob/v1.0.8/docs/REVIEWER_GUIDE.md)"
@@ -706,9 +709,11 @@ def documentation_page():
     st.markdown(f"""
 ### Full dsRNASeeker workflow
 
-The standalone pipeline accepts FASTQ or BAM input.
+The standalone pipeline accepts FASTQ or BAM input. For supervised analysis
+with the archived v1.0.8 code, use scikit-learn below 1.10.
+The paper replay already specifies scikit-learn 1.9.0.
 
-- [Installation and usage instructions]({GITHUB}/tree/v1.0.8)
+- [Installation and compatibility notes]({GITHUB}/blob/main/README.md#installation)
 - [Archived software v1.0.8]({SOFTWARE_DOI})
 - [Manuscript reproduction instructions]({GITHUB}/blob/v1.0.8/docs/REVIEWER_GUIDE.md)
 - [Benchmark and reproduction data]({DATA_DOI})

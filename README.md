@@ -350,6 +350,10 @@ dsRNASeeker prioritizes **putative** inverted-TE-pair dsRNA candidates.
 
 ## Versions and citation
 
+Cite [dsRNASeeker v1.0.8](https://doi.org/10.5281/zenodo.25493404) for the manuscript benchmarks and supplementary analyses. The [versioned reviewer guide](https://github.com/tud03125/dsRNASeeker/blob/v1.0.8/docs/REVIEWER_GUIDE.md) starts from distributed processed inputs. The [study map](reproduce_manuscript/data/STUDY_LIBRARY_MAP.md) documents sample selection and which assay labels are supplied.
+
+For the archived v1.0.8 code, use scikit-learn 1.9.0 with Python 3.11 for the paper checks. The supplied replay requirements already pin that version. For a separate full Conda installation from that tag, change the scikit-learn upper bound in environment.yml from `<2` to `<1.10` before creating the environment. The supervised model uses a parameter removed in 1.10. The maintained web app includes updated dependencies and links. The web interface bundled with the archive still displays the previous citation.
+
 Record the commit or release used, the input files, reference versions, command line and software environment. The September Linux snapshot in `environment-linux-64-explicit.txt` documents an earlier installation. The [replay environment](docs/replay-requirements.txt) records the Python package versions for the supplementary checks.
 
 [The v1.0.7 source archive](https://doi.org/10.5281/zenodo.25204965) predates the additional supplementary analyses. When citing those analyses, identify the exact revision that contains them.
